@@ -1,6 +1,6 @@
 # k-education-doctest
 
-K1961 · 文档片段测试 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1961 · 文档片段测试 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 文档代码片段测试执行器，强制无法编译的示例绝不计为通过，校验运行退出码与预期结果匹配（支持预期运行失败测试）。
 
@@ -11,7 +11,7 @@ K1961 · 文档片段测试 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_doctest;`：
 
 ```sh
-k add kense-labs/k-education-doctest --version "^0.1.0"
+k add kense-labs/k-education-doctest --version "^0.1.1"
 k lock
 k audit
 ```
