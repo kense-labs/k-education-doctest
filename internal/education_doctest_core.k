@@ -1,4 +1,4 @@
-namespace core;
+namespace education_doctest_core;
 
 import std;
 

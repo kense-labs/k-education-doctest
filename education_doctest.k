@@ -1,7 +1,7 @@
 namespace education_doctest;
 
 import std;
-import .internal.core;
+import .internal.education_doctest_core;
 
 struct DoctestResult {
     ok:     bool = false,
@@ -19,7 +19,7 @@ fn test_snippet(compiled: bool, exit_code: i64, expect_err: bool) -> DoctestResu
     if !compiled {
         return DoctestResult { ok: false, rc: 1, passed: false };
     }
-    if !core::verdict_match(exit_code, expect_err) {
+    if !education_doctest_core::verdict_match(exit_code, expect_err) {
         return DoctestResult { ok: false, rc: 2, passed: false };
     }
     return DoctestResult { ok: true, rc: 0, passed: true };
